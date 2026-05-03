@@ -1,0 +1,69 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Add MikroTik RouterBOARD Health",
+        "description": "Enter RouterOS API and SNMP details. SNMP values are verified before entities are created.",
+        "data": {
+          "host": "Host/IP address",
+          "username": "RouterOS API username",
+          "password": "RouterOS API password",
+          "api_port": "API port",
+          "api_ssl": "Use API SSL/TLS",
+          "snmp_community": "SNMP community",
+          "snmp_version": "SNMP version",
+          "snmp_port": "SNMP port",
+          "poll_interval": "Poll interval",
+          "enabled_groups": "Enabled sensor groups"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Cannot connect to the RouterOS API.",
+      "invalid_auth": "RouterOS API authentication failed.",
+      "snmp_failed": "SNMP validation failed. Check that SNMP is enabled and reachable from Home Assistant.",
+      "no_health_sensors": "No supported health sensors were discovered.",
+      "unknown": "Unexpected error."
+    },
+    "abort": {
+      "already_configured": "This RouterBOARD is already configured."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "MikroTik RouterBOARD Health options",
+        "data": {
+          "poll_interval": "Poll interval",
+          "snmp_community": "SNMP community",
+          "snmp_port": "SNMP port",
+          "api_port": "API port",
+          "api_ssl": "Use API SSL/TLS",
+          "enabled_groups": "Enabled sensor groups",
+          "rediscover": "Rediscover sensors now"
+        }
+      }
+    }
+  },
+  "entity": {
+    "binary_sensor": {
+      "online": {
+        "name": "Online"
+      }
+    }
+  },
+  "issues": {
+    "cannot_connect": {
+      "title": "MikroTik RouterBOARD is unreachable",
+      "description": "{name}: {message}"
+    },
+    "invalid_auth": {
+      "title": "MikroTik RouterOS authentication failed",
+      "description": "{name}: {message}"
+    },
+    "snmp_failed": {
+      "title": "MikroTik SNMP polling failed",
+      "description": "{name}: {message}"
+    }
+  }
+}

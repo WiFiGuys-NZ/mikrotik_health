@@ -1,0 +1,15 @@
+{
+  "domain": "mikrotik_routerboard_health",
+  "name": "MikroTik RouterBOARD Health",
+  "codeowners": [],
+  "config_flow": true,
+  "dependencies": [],
+  "documentation": "https://github.com/example/mikrotik-routerboard-health",
+  "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/example/mikrotik-routerboard-health/issues",
+  "requirements": [
+    "librouteros==3.2.1",
+    "pysnmp==7.1.16"
+  ],
+  "version": "0.1.0"
+}
